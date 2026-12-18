@@ -1,8 +1,8 @@
-\# Troubleshooting: Proxmox vmbr0 DHCP Network Issue
+# Troubleshooting: Proxmox vmbr0 DHCP Network Issue
 
 
 
-\## 1. Problem Description
+## 1. Problem Description
 
 
 
@@ -18,23 +18,23 @@ This caused network connectivity problems because the previous IP address and ga
 
 
 
-\## 2. Environment
+## 2. Environment
 
 
 
-\- Hypervisor: VMware Workstation
+- Hypervisor: VMware Workstation
 
-\- Virtualized platform: Proxmox VE 9.2-1
+- Virtualized platform: Proxmox VE 9.2-1
 
-\- Network mode: Bridged
+- Network mode: Bridged
 
-\- Physical network adapter: Wi-Fi
+- Physical network adapter: Wi-Fi
 
-\- Proxmox management interface: vmbr0
+- Proxmox management interface: vmbr0
 
 
 
-\## 3. Initial Configuration
+## 3. Initial Configuration
 
 
 
@@ -42,9 +42,9 @@ The original configuration used a static IP:
 
 
 
-\- IP address: 192.168.0.122/24
+- IP address: 192.168.0.122/24
 
-\- Default gateway: 192.168.0.1
+- Default gateway: 192.168.0.1
 
 
 
@@ -52,11 +52,11 @@ However, the home network used:
 
 
 
-\- Host IP: 192.168.1.36
+- Host IP: 192.168.1.36
 
-\- Default gateway: 192.168.1.1
+- Default gateway: 192.168.1.1
 
-\- DHCP range: 192.168.1.33–192.168.1.199
+- DHCP range: 192.168.1.33–192.168.1.199
 
 
 
@@ -64,7 +64,7 @@ The network configurations did not match.
 
 
 
-\## 4. Root Cause
+## 4. Root Cause
 
 
 
@@ -76,7 +76,7 @@ VMware Bridged networking connects the virtual machine to the physical network, 
 
 
 
-\## 5. Solution Applied
+## 5. Solution Applied
 
 
 
@@ -120,7 +120,7 @@ ifreload -a
 
 
 
-\## 6. Verification
+## 6. Verification
 
 
 
@@ -148,29 +148,29 @@ Expected results:
 
 
 
-\- Proxmox receives an IP address from the currently connected network.
+- Proxmox receives an IP address from the currently connected network.
 
-\- The default gateway matches the current router.
+- The default gateway matches the current router.
 
-\- Proxmox can communicate with the gateway.
-
-
-
-\*\*Status:\*\* Pending final network verification.
+- Proxmox can communicate with the gateway.
 
 
 
-\## 7. Lessons Learned
+*\*Status:\*\* Pending final network verification.
 
 
 
-\- Bridged networking connects a virtual machine to the physical network.
+## 7. Lessons Learned
 
-\- A static IP configuration remains unchanged when moving between networks.
 
-\- DHCP allows the Proxmox management interface to obtain network settings automatically.
 
-\- Always back up network configuration files before modifying them.
+- Bridged networking connects a virtual machine to the physical network.
+
+- A static IP configuration remains unchanged when moving between networks.
+
+- DHCP allows the Proxmox management interface to obtain network settings automatically.
+
+- Always back up network configuration files before modifying them.
 
 \- Verify IP addressing and routing after network changes.
 
