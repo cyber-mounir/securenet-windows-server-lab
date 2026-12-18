@@ -94,11 +94,11 @@ auto vmbr0
 
 iface vmbr0 inet dhcp
 
-&#x20;   bridge-ports nic0
+#x20;   bridge-ports nic0
 
-&#x20;   bridge-stp off
+#x20;   bridge-stp off
 
-&#x20;   bridge-fd 0
+#x20;   bridge-fd 0
 
 ```
 
