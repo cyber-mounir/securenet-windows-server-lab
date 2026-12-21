@@ -168,3 +168,6 @@ Expected results:
 
 \- Verify IP addressing and routing after network changes.
 
+
+
+<img width="248" height="140" alt="image" src="https://github.com/user-attachments/assets/47f2f6b5-ce4d-4ee2-81ff-cded516d6447" />
