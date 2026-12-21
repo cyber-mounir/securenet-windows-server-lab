@@ -168,7 +168,7 @@ Expected results:
 
 - Verify IP addressing and routing after network changes.
 
-##These are a pictures about configuration from staic ip to dhcp : 
+## These are a pictures about configuration from staic ip to dhcp : 
 
 
 
