@@ -150,7 +150,7 @@ Expected results:
 
 
 
-*\*Status:\*\* Pending final network verification.
+\*Status:\*\* Pending final network verification.
 
 
 
